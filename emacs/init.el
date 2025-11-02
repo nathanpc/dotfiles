@@ -54,5 +54,4 @@
 (require 'user-interface)
 (require 'key-bindings)
 (require 'code-styling)
-(require 'lisp-config)
 (require 'mode-settings)

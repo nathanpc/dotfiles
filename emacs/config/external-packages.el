@@ -18,15 +18,4 @@
 (require 'rainbow-delimiters)
 (add-hook 'prog-mode-hook #'rainbow-delimiters-mode)
 
-;;
-;; Special Modes
-;;
-
-;; Man completion.
-(require 'man-completion)
-
-; Rich Text Format
-(autoload 'rtf-mode "rtf-mode" "RTF mode" t)
-(add-to-list 'auto-mode-alist '("\\.rtf$" . rtf-mode))
-
 (provide 'external-packages)
