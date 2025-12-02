@@ -27,6 +27,9 @@ end
 fish_add_path /usr/local/sbin /usr/local/bin /sbin /usr/local/bin
 fish_add_path -P ~/dotfiles/scripts
 
+# Add our own fork of MicroEmacs to the system PATH.
+test -d ~/src/forks/microemacs/jasspa; and fish_add_path -P ~/src/forks/microemacs/jasspa
+
 # Host-specific stuff.
 test -r ~/.config/fish/config.(hostname -s).fish; and source ~/.config/fish/config.(hostname -s).fish
 test -d ~/.config/fish/functions/(hostname -s); and set -gx fish_function_path ~/.config/fish/functions/(hostname -s) $fish_function_path
