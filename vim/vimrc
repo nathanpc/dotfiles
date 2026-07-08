@@ -26,11 +26,11 @@ end
 
 " Colorscheme
 set background=dark
-colorscheme slate
+colorscheme Tomorrow-Night
 
 " Fix for fonts and themes in terminal and GUI mode.
 if has("gui_running")
-	set lines=55 columns=84
+	set lines=55 columns=90
 
 	if has("gui_win32")
 		" Windows font.
