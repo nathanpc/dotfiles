@@ -65,8 +65,6 @@ vim: $(DOTFILESDIR)/vim/vim/ $(DOTFILESDIR)/vim/vimrc
 	@echo "    Symlinking dotfiles..."
 	$(LN) $(DOTFILESDIR)/vim/vim/ $(HOME)/.vim
 	$(LN) $(DOTFILESDIR)/vim/vimrc $(HOME)/.vimrc
-	@echo "    Downloading Vundle..."
-	test -d $(HOME)/.vim/bundle/Vundle.vim || $(GIT) clone https://github.com/VundleVim/Vundle.vim.git $(HOME)/.vim/bundle/Vundle.vim
 	@echo $(TXTDONE)
 
 # Emacs
